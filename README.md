@@ -180,3 +180,12 @@ FR : Borner les fréquences d’affectation des codes en conservant les revues e
 EN: Bound code-assignment frequencies while keeping pending reviews unknown.
 
 ES: Acotar frecuencias de asignación de códigos conservando revisiones pendientes como desconocidas.
+
+
+## Mise à jour / Update / Actualización
+
+Calcule les décomptes de prévalence en un passage sur les affectations déclarées.
+
+Count prevalence bounds in one pass over declared assignments. Pending reviews remain unknown.
+
+Calcular los límites de prevalencia en una sola pasada. Las revisiones pendientes siguen siendo desconocidas.
